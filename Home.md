@@ -8,4 +8,5 @@ Vamos colocar alguns conteúdos interessantes para que vocês possam começar a 
 
 
 `Nível avançado:`
+
 [Curso de Redes Neurais Convolucionais para Reconhecimento de Imagens de Stanford](http://cs231n.github.io/convolutional-networks/)
