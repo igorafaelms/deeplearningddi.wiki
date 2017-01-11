@@ -1,6 +1,5 @@
-# # # # 
+# 
 Bem Vindo ao wiki de Deep Learning!
-# # # # 
 
 Vamos colocar alguns conteúdos interessantes para que vocês possam começar a entender um pouco mais.
 
