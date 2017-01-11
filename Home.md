@@ -16,4 +16,5 @@ Vamos colocar alguns conteúdos interessantes para que vocês possam começar a 
 
 `Nível avançado:`
 
+[Curso de Machine Learning com os princípios matemáticos básicos (Stanford)](https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwj066-hw7rRAhUBjpAKHdawAsIQFgguMAA&url=https%3A%2F%2Fpt.coursera.org%2Flearn%2Fmachine-learning&usg=AFQjCNEw7fs6_u9lmYadZzLIplcwQvlEzA&sig2=8kl6sytDlGY6qnRIOZ-3FQ)
 [Curso de Redes Neurais Convolucionais para Reconhecimento de Imagens de Stanford](http://cs231n.github.io/convolutional-networks/)
