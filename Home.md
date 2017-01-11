@@ -10,6 +10,10 @@ Vamos colocar alguns conteúdos interessantes para que vocês possam começar a 
 
 [Resenha do Primeiro Congresso de Machine Learning na Radiologia - C-MIMI por Thiago Júlio](http://www.thiagojulio.co/inteligencia-artificial-na-radiologia/)
 
+`Nível intermediário`
+
+[Livro online sobre Redes Neurais e Deep Learning](http://neuralnetworksanddeeplearning.com)
+
 `Nível avançado:`
 
 [Curso de Redes Neurais Convolucionais para Reconhecimento de Imagens de Stanford](http://cs231n.github.io/convolutional-networks/)
