@@ -8,6 +8,8 @@ Vamos colocar alguns conteúdos interessantes para que vocês possam começar a 
 
 [Curso de Python](https://www.codecademy.com/learn/python)
 
+[Resenha do Primeiro Congresso de Machine Learning na Radiologia - C-MIMI por Thiago Júlio](http://www.thiagojulio.co/inteligencia-artificial-na-radiologia/)
+
 `Nível avançado:`
 
 [Curso de Redes Neurais Convolucionais para Reconhecimento de Imagens de Stanford](http://cs231n.github.io/convolutional-networks/)
