@@ -16,6 +16,8 @@ Vamos colocar alguns conteúdos interessantes para que vocês possam começar a 
 
 [Livro online sobre Redes Neurais e Deep Learning](http://neuralnetworksanddeeplearning.com)
 
+[Top 9 Python Deep Learning Libraries](http://www.pyimagesearch.com/2016/06/27/my-top-9-favorite-python-deep-learning-libraries/)
+
 `Nível avançado:`
 
 [Curso de Machine Learning com os princípios matemáticos básicos (Stanford)](https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwj066-hw7rRAhUBjpAKHdawAsIQFgguMAA&url=https%3A%2F%2Fpt.coursera.org%2Flearn%2Fmachine-learning&usg=AFQjCNEw7fs6_u9lmYadZzLIplcwQvlEzA&sig2=8kl6sytDlGY6qnRIOZ-3FQ)
