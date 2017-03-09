@@ -4,6 +4,9 @@ Vamos colocar alguns conteúdos interessantes para que vocês possam começar a 
 
 `Nível básico:`
 
+[Capítulo sobre Deep Learning](http://neuralnetworksanddeeplearning.com/chap6.html)
+Para médicos recomendamos pular as equações e códigos de programas. O texto é bastante explicativo, principalmente o tópico 'Recent progress in image recognition'.
+
 [Palestra do TED - Enlitic](https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwi7jsipnLrRAhXDWpAKHeixAysQtwIIMTAA&url=https%3A%2F%2Fwww.ted.com%2Ftalks%2Fjeremy_howard_the_wonderful_and_terrifying_implications_of_computers_that_can_learn%3Flanguage%3Dpt-br&usg=AFQjCNF79rjCr5Cm4MpIVqvKaOCLPqLP-g&sig2=yEw3D1oHVbqdyD6MGo_ZaA)
 
 [Curso básico de Ciências da Computação (Udacity)](https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwic7o7Xw7rRAhXEEJAKHel_Cu4QFggcMAA&url=https%3A%2F%2Fbr.udacity.com%2Fcourse%2Fintro-to-computer-science--cs101%2F&usg=AFQjCNHrSEWS90o32sFSzIGNGV7CQVcoDA&sig2=3LkbeI3iq3GLshoKXbyuBg)
