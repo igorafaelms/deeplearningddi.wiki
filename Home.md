@@ -4,12 +4,12 @@ Vamos colocar alguns conteúdos interessantes para que vocês possam começar a 
 
 `Nível básico:`
 
-[Capítulo sobre Deep Learning](http://neuralnetworksanddeeplearning.com/chap6.html)
-Para médicos recomendamos pular as equações e códigos de programas. O texto é bastante explicativo, principalmente o tópico 'Recent progress in image recognition'.
-
 [Introdução a Redes Neurais com termos simples](https://www.youtube.com/watch?v=P2HPcj8lRJE)
 
 [Introdução a Redes Neurais CONVOLUCIONAIS com termos simples](https://www.youtube.com/watch?v=JiN9p5vWHDY)
+
+[Capítulo sobre Deep Learning](http://neuralnetworksanddeeplearning.com/chap6.html)
+Para médicos recomendamos pular as equações e códigos de programas. O texto é bastante explicativo, principalmente o tópico 'Recent progress in image recognition'.
 
 [Palestra do TED - Enlitic](https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwi7jsipnLrRAhXDWpAKHeixAysQtwIIMTAA&url=https%3A%2F%2Fwww.ted.com%2Ftalks%2Fjeremy_howard_the_wonderful_and_terrifying_implications_of_computers_that_can_learn%3Flanguage%3Dpt-br&usg=AFQjCNF79rjCr5Cm4MpIVqvKaOCLPqLP-g&sig2=yEw3D1oHVbqdyD6MGo_ZaA)
 
